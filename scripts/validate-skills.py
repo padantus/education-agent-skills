@@ -12,11 +12,8 @@ SUPPORTED_INPUT_TYPES = {"string", "array", "integer", "number", "boolean"}
 SUPPORTED_EVIDENCE_STRENGTHS = {
     "strong",
     "moderate",
-    "low-moderate",
-    "medium",
     "emerging",
     "original",
-    "practitioner",
 }
 
 

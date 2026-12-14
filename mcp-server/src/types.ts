@@ -23,11 +23,8 @@ export interface OutputSchema {
 export const EVIDENCE_STRENGTHS = [
   "strong",
   "moderate",
-  "low-moderate",
-  "medium",
   "emerging",
   "original",
-  "practitioner",
 ] as const;
 
 export type EvidenceStrength = (typeof EVIDENCE_STRENGTHS)[number];

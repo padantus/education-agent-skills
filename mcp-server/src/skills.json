@@ -2134,7 +2134,7 @@
       "domain": "ai-literacy",
       "version": "1.0",
       "contributor": "Gareth Manning",
-      "evidence_strength": "low-moderate",
+      "evidence_strength": "emerging",
       "evidence_sources": [
         "Brown et al. (2020) — Language Models are Few-Shot Learners (GPT-3 few-shot prompting)",
         "Liu et al. (2023) — Pre-Train, Prompt, and Predict: a systematic survey of prompting methods in NLP",
@@ -10464,7 +10464,7 @@
       "skill_name": "Coherent Rubric Logic Builder",
       "domain": "original-frameworks",
       "version": "1.0",
-      "evidence_strength": "emerging",
+      "evidence_strength": "original",
       "evidence_sources": [
         "Manning — REAL School Rubric Logic Guide v2.1 (January 2026, original methodology)",
         "Burch (1970) — Four stages of competence (unconscious incompetence → conscious incompetence → conscious competence → unconscious competence)",
@@ -10685,7 +10685,7 @@
       "skill_name": "Developmental Band System Designer",
       "domain": "original-frameworks",
       "version": "1.0",
-      "evidence_strength": "emerging",
+      "evidence_strength": "original",
       "evidence_sources": [
         "Manning — Developmental band system (original, active implementation at REAL School Budapest)",
         "Piaget (1952) — The origins of intelligence in children (developmental stages as rationale)",
@@ -11274,7 +11274,7 @@
       "skill_name": "Purpose-Driven Learning Target Authoring Guide",
       "domain": "original-frameworks",
       "version": "2.0",
-      "evidence_strength": "emerging",
+      "evidence_strength": "original",
       "evidence_sources": [
         "Manning — Learning Target Authoring Guide v4.0 (2026, original methodology)",
         "Black & Wiliam (1998) — Assessment and classroom learning (clear learning intentions as prerequisite for formative assessment)",
@@ -11892,7 +11892,7 @@
       "skill_name": "SEEDS Regenerative Inquiry Cycle",
       "domain": "original-frameworks",
       "version": "1.0",
-      "evidence_strength": "emerging",
+      "evidence_strength": "original",
       "evidence_sources": [
         "Manning (2025) — SEEDS cycle, published in All Thoughts Subject to Change (Substack)",
         "Manning (2025) — Metabolising Regeneration (regenerative vs restorative vs sustainable spectrum)",
@@ -12017,7 +12017,7 @@
       "skill_name": "Self-Determined Project Design Protocol",
       "domain": "original-frameworks",
       "version": "1.0",
-      "evidence_strength": "emerging",
+      "evidence_strength": "original",
       "evidence_sources": [
         "Manning — Personal project mentoring methodology (original, developed through capstone mentoring and international teaching)",
         "Zimmerman (2000, 2002) — Self-regulated learning: forethought, performance, self-reflection phases",
@@ -12808,7 +12808,7 @@
       "skill_name": "Panel review — seven-role independent-mode review of framework artefacts",
       "domain": "professional-learning",
       "version": "1.0.0",
-      "evidence_strength": "medium",
+      "evidence_strength": "moderate",
       "evidence_sources": [
         "Wiliam, D. (2011) — Embedded Formative Assessment, Solution Tree: formative feedback architecture, inter-rater reliability, scoreability as the test of a criterion.",
         "Claxton, G. (2002) — Building Learning Power, TLO: dispositions as ongoing stance rather than episodic performance; cultivation over training.",

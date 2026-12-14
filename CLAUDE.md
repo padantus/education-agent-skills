@@ -13,9 +13,9 @@ TypeScript (77.9%), Python (16.7%). Playwright for testing. Skills are structure
 1. STATE.md — current build state. If it doesn't exist, note its absence and proceed. Do not create one from guesses — create it at session end from verified work.
 2. This file
 3. README.md — installation methods, skill format, architecture
-4. ARCHITECTURE.md — three-layer system design
-5. EVIDENCE.md — evidence strength ratings and methodology
-6. EXCLUSIONS.md — what was deliberately excluded and why
+4. docs/ARCHITECTURE.md — three-layer system design
+5. docs/EVIDENCE.md — evidence strength ratings and methodology
+6. docs/EXCLUSIONS.md — what was deliberately excluded and why
 
 ## Critical build workflow
 After adding or editing ANY skill, these four steps are mandatory before committing:

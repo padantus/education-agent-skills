@@ -12,7 +12,7 @@ skill_id: "original-frameworks/self-determined-project-design-protocol"
 skill_name: "Self-Determined Project Design Protocol"
 domain: "original-frameworks"
 version: "1.0"
-evidence_strength: "emerging"
+evidence_strength: "original"
 evidence_sources:
   - "Manning — Personal project mentoring methodology (original, developed through capstone mentoring and international teaching)"
   - "Zimmerman (2000, 2002) — Self-regulated learning: forethought, performance, self-reflection phases"

@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "generated": "2026-12-01T22:34:00.096899+00:00",
+  "generated": "2026-12-14T07:03:13.777205+00:00",
   "standard": "agent-skills-1.0",
   "total_skills": 165,
   "domains": [
@@ -765,7 +765,7 @@
       "domain": "ai-literacy",
       "description": "Design a learning sequence teaching prompt quality \u2014 comparing vague vs. refined prompts to show why specificity and context transform AI output. Use when students use AI without understanding why output quality varies.",
       "disable_model_invocation": false,
-      "evidence_strength": "low-moderate",
+      "evidence_strength": "emerging",
       "tags": [
         "AI-literacy",
         "prompt-engineering",
@@ -3250,7 +3250,7 @@
       "domain": "original-frameworks",
       "description": "Build a five-level rubric with coherent logic for a learning target within a developmental band. Use for Manning methodology programmes where Competent = success. For general curriculum rubrics, use criterion-referenced-rubric-generator instead.",
       "disable_model_invocation": true,
-      "evidence_strength": "emerging",
+      "evidence_strength": "original",
       "tags": [
         "rubric",
         "Manning",
@@ -3323,7 +3323,7 @@
       "domain": "original-frameworks",
       "description": "Design a developmental band system mapping student growth from early childhood through upper secondary. Use when building competency-based curriculum architecture for a school or programme.",
       "disable_model_invocation": true,
-      "evidence_strength": "emerging",
+      "evidence_strength": "original",
       "tags": [
         "developmental-bands",
         "competency",
@@ -3502,7 +3502,7 @@
       "domain": "original-frameworks",
       "description": "Author learning targets for a competency across developmental bands with precise, observable progression language. Use when writing 'I can' statements for competency-based programmes.",
       "disable_model_invocation": true,
-      "evidence_strength": "emerging",
+      "evidence_strength": "original",
       "tags": [
         "learning-targets",
         "Manning",
@@ -3694,7 +3694,7 @@
       "domain": "original-frameworks",
       "description": "Design a SEEDS regenerative inquiry cycle connecting place-based learning to ecological awareness for young learners. Use when building early childhood or primary inquiry around ecosystems and community.",
       "disable_model_invocation": true,
-      "evidence_strength": "emerging",
+      "evidence_strength": "original",
       "tags": [
         "SEEDS",
         "regenerative",
@@ -3729,7 +3729,7 @@
       "domain": "original-frameworks",
       "description": "Structure a student's self-determined project with mentoring checkpoints, competency alignment, and reflection. Use when guiding student-led projects within a competency-based framework.",
       "disable_model_invocation": true,
-      "evidence_strength": "emerging",
+      "evidence_strength": "original",
       "tags": [
         "self-determined",
         "project",
@@ -3967,7 +3967,7 @@
       "domain": "professional-learning",
       "description": "Seven-role curriculum artefact review calibrated for wellbeing/SEL. Uses simulated perspectives in one session; mean>=88 and no role<70 are practitioner heuristics, not validated gates.",
       "disable_model_invocation": true,
-      "evidence_strength": "medium",
+      "evidence_strength": "moderate",
       "tags": [
         "panel-review",
         "quality-assurance",
