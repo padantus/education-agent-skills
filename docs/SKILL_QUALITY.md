@@ -23,7 +23,7 @@ Record **supported in text**, **concern** or **not established**, with a reason,
 
 Research-grounded claims should cite identifiable sources and represent their actual findings and limits. Evidence for one component does not validate a complete composed workflow. The [evidence bibliography](EVIDENCE.md) is selective, not verification of every claim. Original/practitioner methods remain welcome under the existing inclusion policy when their status, distinctive method and limits are clear.
 
-Keep recorded evidence-strength labels honest. Existing metadata includes `strong`, `moderate`, `emerging`, `original`, `practitioner` and legacy `low-moderate`/`medium` values. Their presence is not a new mapping, regrading or uniform review of the underlying evidence. A material change to a claim or rating needs its own rationale and source check.
+Keep recorded evidence-strength labels honest. The accepted values are `strong`, `moderate`, `emerging` and `original`; the validators reject anything else. Use `original` for practitioner-originated frameworks in Domain 15, and keep composite orchestrators at `emerging`. The legacy `low-moderate` and `medium` values were retired in December 2026 (mapped to `emerging` and `moderate`). A material change to a claim or rating needs its own rationale and source check.
 
 ## Review a change
 

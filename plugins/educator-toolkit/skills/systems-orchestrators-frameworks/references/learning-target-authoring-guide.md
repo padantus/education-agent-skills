@@ -12,7 +12,7 @@ skill_id: "original-frameworks/learning-target-authoring-guide"
 skill_name: "Purpose-Driven Learning Target Authoring Guide"
 domain: "original-frameworks"
 version: "2.0"
-evidence_strength: "emerging"
+evidence_strength: "original"
 evidence_sources:
   - "Manning — Learning Target Authoring Guide v4.0 (2026, original methodology)"
   - "Black & Wiliam (1998) — Assessment and classroom learning (clear learning intentions as prerequisite for formative assessment)"

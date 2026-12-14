@@ -40,7 +40,7 @@ Routes to **14 canonical educator skills** (13 auto-eligible, 1 explicit-only) o
 
 | Explicit-Only Skill | Evidence | Only Use When Explicitly Requested | Reference File |
 | --- | --- | --- | --- |
-| `panel-review` | Medium | Seven-role curriculum artefact review calibrated for wellbeing/SEL. Uses simulated perspectives in one session; mean>=88 and no role<70 are practitioner heuristics, not validated gates. | [references/panel-review.md](references/panel-review.md) |
+| `panel-review` | Moderate | Seven-role curriculum artefact review calibrated for wellbeing/SEL. Uses simulated perspectives in one session; mean>=88 and no role<70 are practitioner heuristics, not validated gates. | [references/panel-review.md](references/panel-review.md) |
 
 ## Specialty Guardrails & Disambiguation
 

@@ -12,7 +12,7 @@ skill_id: "original-frameworks/seeds-regenerative-inquiry-cycle"
 skill_name: "SEEDS Regenerative Inquiry Cycle"
 domain: "original-frameworks"
 version: "1.0"
-evidence_strength: "emerging"
+evidence_strength: "original"
 evidence_sources:
   - "Manning (2025) — SEEDS cycle, published in All Thoughts Subject to Change (Substack)"
   - "Manning (2025) — Metabolising Regeneration (regenerative vs restorative vs sustainable spectrum)"

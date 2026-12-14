@@ -12,7 +12,7 @@ skill_id: "original-frameworks/developmental-band-system-designer"
 skill_name: "Developmental Band System Designer"
 domain: "original-frameworks"
 version: "1.0"
-evidence_strength: "emerging"
+evidence_strength: "original"
 evidence_sources:
   - "Manning — Developmental band system (original, active implementation at REAL School Budapest)"
   - "Piaget (1952) — The origins of intelligence in children (developmental stages as rationale)"

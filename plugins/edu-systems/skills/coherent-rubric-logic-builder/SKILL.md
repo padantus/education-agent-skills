@@ -12,7 +12,7 @@ skill_id: "original-frameworks/coherent-rubric-logic-builder"
 skill_name: "Coherent Rubric Logic Builder"
 domain: "original-frameworks"
 version: "1.0"
-evidence_strength: "emerging"
+evidence_strength: "original"
 evidence_sources:
   - "Manning — REAL School Rubric Logic Guide v2.1 (January 2026, original methodology)"
   - "Burch (1970) — Four stages of competence (unconscious incompetence → conscious incompetence → conscious competence → unconscious competence)"
